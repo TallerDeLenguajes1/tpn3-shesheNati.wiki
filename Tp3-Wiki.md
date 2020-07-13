@@ -7,10 +7,18 @@ Puedes usar la wiki de tu repositorio para compartir contenido en forma completa
 
 ## ¿Cuales son las diferencias entre memoria dinámica y estática?
 
-               ###    Memoria Dinámica                                  |                  ### Memoria Estática
+## Memoria Dinámica                                                 
 
-* Usada en tiempo de complilacion                                                     * Usada en tiempo de ejecución.                                              
-* No es necesario saber el tamaño de las estructuras                                  * Se debe conocer previamente el tamaño de sus estructuras
-* Puede ser guarda en forma aleatoria                                                 * Se guarda en forma secuencial
-* Velocidad de acceso mas lenta                                                       * Velocidad de acceso es alta
-* Permite ser redimensionada                                                          * No permite ser redimensionada en tiempo de ejecucion
+* Usada en tiempo de complilacion                                                                                            
+* No es necesario saber el tamaño de las estructuras                                 
+* Puede ser guarda en forma aleatoria                                                 
+* Velocidad de acceso mas lenta                                                       
+* Permite ser redimensionada                                                         
+
+##  Memoria Estática
+
+* Usada en tiempo de ejecución. 
+* Se debe conocer previamente el tamaño de sus estructuras
+* Se guarda en forma secuencial
+* Velocidad de acceso es alta
+* No permite ser redimensionada en tiempo de ejecucion
